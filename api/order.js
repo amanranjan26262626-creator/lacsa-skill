@@ -9,7 +9,7 @@ module.exports = async (req, res) => {
   if (typeof b === 'string') { try { b = JSON.parse(b); } catch (e) { b = {}; } }
   const P = {
     bootcamp: { amount: 99900, receipt: 'bootcamp_', course: 'AI Skills Bootcamp' },
-    workshop: { amount: 900, receipt: 'workshop_', course: 'AI Workshop 28 Nov' },
+    workshop: { amount: 900, receipt: 'workshop_', course: 'AI Workshop 6 Dec' },
   };
   const prod = P[b.product] || P.bootcamp;
   try {
